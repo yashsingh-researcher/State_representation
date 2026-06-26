@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="91d56bd8-f2fb-4e13-a336-6c039c1978c7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/actions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/delete_checkpoints.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/diaganose_problem.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/dqn_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/enhanced_markov.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluate_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluate_q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/export_features.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/feature_audit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/feature_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/layer_audit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/live_monitor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/market_structure.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/markov.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/markov_features.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/markov_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pattern_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ppo_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/predictive_audit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/q_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/raw_feature_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/replay_buffer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rsrch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rule_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/state_discretizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/trading_env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_dqn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_ppo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_rsrch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training_loop.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vec_trading_env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vecrsrch.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="37ueop9A702dD938lSGB3yNz9ES" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.data_prep.executor&quot;: &quot;Run&quot;,
+    &quot;Python.delete_checkpoints.executor&quot;: &quot;Run&quot;,
+    &quot;Python.diaganose_problem.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dqn_agent.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluate_model.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluate_q.executor&quot;: &quot;Run&quot;,
+    &quot;Python.export_features.executor&quot;: &quot;Run&quot;,
+    &quot;Python.feature_audit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.feature_builder.executor&quot;: &quot;Run&quot;,
+    &quot;Python.layer_audit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.live_monitor.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.markov.executor&quot;: &quot;Run&quot;,
+    &quot;Python.predictive_audit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.rsrch.executor&quot;: &quot;Run&quot;,
+    &quot;Python.trading_env.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_dqn.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_ppo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_q.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_rsrch.executor&quot;: &quot;Run&quot;,
+    &quot;Python.training_loop.executor&quot;: &quot;Run&quot;,
+    &quot;Python.training_lopp.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/pushk/PycharmProjects/myai/src/checkpoints/full_89_fulltrain&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\pushk\PycharmProjects\myai\src\checkpoints\full_89_fulltrain" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\pushk\PycharmProjects\myai\src" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="91d56bd8-f2fb-4e13-a336-6c039c1978c7" name="Changes" comment="" />
+      <created>1767757561307</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767757561307</updated>
+    </task>
+    <servers />
+  </component>
+</project>
